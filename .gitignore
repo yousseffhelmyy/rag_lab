@@ -1,0 +1,5 @@
+venv/
+db_simple/
+db_advanced/
+.gradio/
+__pycache__/
